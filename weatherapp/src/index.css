@@ -1,0 +1,83 @@
+:root {
+  --sans: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: var(--sans);
+  color: #172033;
+  background: #edf2f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+button,
+select,
+input,
+textarea {
+  font-family: inherit;
+}
+
+.site-nav {
+  position: relative;
+  z-index: 1;
+  padding: 0 28px;
+  border-bottom: 1px solid rgba(208, 219, 235, 0.75);
+  background: rgba(247, 249, 252, 0.9);
+  backdrop-filter: blur(14px);
+}
+
+.site-nav ul {
+  width: min(1180px, 100%);
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 15px;
+  border-radius: 11px;
+  color: #64728a;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: #3566c5;
+  background: #e8f0ff;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(53, 99, 233, 0.28);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .site-nav {
+    padding: 0 14px;
+  }
+}

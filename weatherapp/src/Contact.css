@@ -1,0 +1,128 @@
+.contact-page {
+  min-height: calc(100vh - 64px);
+  display: grid;
+  place-items: start center;
+  padding: 56px 28px;
+  color: #1b2434;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(126, 170, 236, 0.13), transparent 24rem),
+    linear-gradient(145deg, #eef3fa, #f7f9fc);
+}
+
+.contact-card {
+  width: min(760px, 100%);
+  padding: clamp(28px, 6vw, 64px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 24px 70px rgba(70, 87, 112, 0.12);
+  backdrop-filter: blur(18px);
+}
+
+.contact-intro {
+  margin-bottom: 32px;
+}
+
+.contact-eyebrow {
+  margin: 0 0 14px;
+  color: #3f70d8;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.contact-intro h1 {
+  margin: 0;
+  font-size: clamp(38px, 6vw, 58px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.contact-description {
+  margin: 16px 0 0;
+  color: #79859a;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.contact-form {
+  display: grid;
+  gap: 18px;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 8px;
+  color: #354158;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dfe6f0;
+  border-radius: 12px;
+  color: #1b2434;
+  background: #fbfcfe;
+  font-size: 15px;
+  font-weight: 400;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #7da2e8;
+  outline: 0;
+  box-shadow: 0 0 0 3px rgba(63, 112, 216, 0.12);
+}
+
+.contact-note {
+  margin: -4px 0 0;
+  color: #79859a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.contact-submit {
+  justify-self: start;
+  min-height: 46px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  background: linear-gradient(145deg, #5c8be8, #3766c6);
+  box-shadow: 0 8px 18px rgba(63, 112, 216, 0.2);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 11px 22px rgba(63, 112, 216, 0.26);
+}
+
+.contact-notice {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  color: #495c7d;
+  background: #edf4ff;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .contact-page {
+    padding: 28px 16px;
+  }
+}
